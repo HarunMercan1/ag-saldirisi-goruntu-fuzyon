@@ -1,0 +1,18 @@
+{
+ "RGB + CNN": {
+  "egitim_sn_30epoch": 72.97252299962565,
+  "tahmin_ms": 0.004946202717365636
+ },
+ "GAF + CNN": {
+  "egitim_sn_30epoch": 70.26803300017491,
+  "tahmin_ms": 0.00480180809254457
+ },
+ "RP + CNN": {
+  "egitim_sn_30epoch": 89.29003299912438,
+  "tahmin_ms": 0.0048308894407492154
+ },
+ "Adaptive Fusion": {
+  "egitim_sn_30epoch": 199.59503500023857,
+  "tahmin_ms": 0.014340762377513796
+ }
+}

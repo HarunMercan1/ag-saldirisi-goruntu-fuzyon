@@ -1,0 +1,8 @@
+.venv/
+.venv_veri/
+data/
+__pycache__/
+*.pt
+sonuclar/kosular/*.npz
+rapor/
+teslim/

@@ -1,6 +1,6 @@
 # Çoklu Görüntü Dönüşümü ve Adaptif Özellik Füzyonu ile Ağ Saldırılarının Tespiti
 
-BMT426 Görüntü İşleme dersi projesi (Proje 1a). CICIDS2017 ağ akışları 32'lik zaman
+BMT426 Görüntü İşleme dersi projesi. CICIDS2017 ağ akışları 32'lik zaman
 pencerelerine bölünür, her pencere RGB, GAF ve RP görüntülerine dönüştürülür, üç CNN
 kolunun özellikleri adaptif olarak birleştirilir.
 
